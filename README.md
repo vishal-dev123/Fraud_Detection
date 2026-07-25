@@ -14,6 +14,7 @@
 * [Setup and Usage](#Setup-and-Usage)
 
 <br/>
+Access the app at http://127.0.0.1:5000
 
 # Introduction
 
@@ -222,8 +223,7 @@ python src/database/init.py
 python run_app.py
 ```
 
-Access the app at http://127.0.0.1:5000
-
+ 
 ### Available Endpoints
 - `/` - Home page with recent predictions
 - `/simulate` - Simulate fraud detection on random events
